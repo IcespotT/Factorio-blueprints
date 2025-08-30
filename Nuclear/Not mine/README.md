@@ -1,1 +1,1 @@
-by Dr. Perec[https://github.com/DrPerec]
+by [Dr. Perec](https://github.com/DrPerec)
