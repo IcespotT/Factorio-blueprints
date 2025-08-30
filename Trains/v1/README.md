@@ -1,0 +1,1 @@
+Designed it when i had like 100 hrs in factorio. Not very good, but if you want
